@@ -1,0 +1,6 @@
+interface:
+  display_name: "个人 Markdown 笔记风格"
+  short_description: "按个人笔记习惯组织中文知识、分层解释、示例和重点强调，支持写作与整理"
+  default_prompt: "使用 $personal-markdown-notes，按照我的笔记风格将下面的内容整理成 Markdown 学习笔记。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "调研并制作个人笔记"
+  short_description: "整合官方资料调研、渐进教学与个人 Markdown 风格，独立完成教程和知识复查"
+  default_prompt: "使用 $research-to-personal-notes，先调研下面的主题，再由浅入深地制作符合我笔记风格的 Markdown 文档。"
+policy:
+  allow_implicit_invocation: true

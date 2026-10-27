@@ -1,0 +1,6 @@
+interface:
+  display_name: "学习与调研"
+  short_description: "从官方资料和实际环境建立学习路线，解释机制与示例并核验版本和知识遗漏"
+  default_prompt: "使用 $research-learning，调研下面的主题，并结合我的基础由浅入深地说明原理、用法和边界。"
+policy:
+  allow_implicit_invocation: true
